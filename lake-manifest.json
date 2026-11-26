@@ -1,0 +1,15 @@
+{"version": "1.1.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/bottledkzk/ternary-edit-code-lean.git",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "c2905b744224a7b1689c2592052efdfc99dbc271",
+   "name": "edit_codes",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "c2905b744224a7b1689c2592052efdfc99dbc271",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "ternary_edit_bounds",
+ "lakeDir": ".lake"}

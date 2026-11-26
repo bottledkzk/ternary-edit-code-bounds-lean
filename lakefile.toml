@@ -1,0 +1,12 @@
+name = "ternary_edit_bounds"
+version = "0.1.0"
+defaultTargets = ["Bounds"]
+precompileModules = true
+
+[[require]]
+name = "edit_codes"
+git = "https://github.com/bottledkzk/ternary-edit-code-lean.git"
+rev = "c2905b744224a7b1689c2592052efdfc99dbc271"
+
+[[lean_lib]]
+name = "Bounds"
