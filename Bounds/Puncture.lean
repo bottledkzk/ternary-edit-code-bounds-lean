@@ -52,4 +52,12 @@ theorem puncture_code {n d : Nat} (hd : 0 < d) {C : List (List α)}
     have hlen := h.bounded u hu
     cases u <;> simp_all
 
+/-- Propagate an upper bound along a whole fixed-excess diagonal. -/
+theorem puncture_upper {n d m : Nat} (hd : 0 < d)
+    (upper : ∀ C : List (List α), IsCode n d C → C.length ≤ m) (k : Nat)
+    (C : List (List α)) (h : IsCode (n+k) (d+k) C) : C.length ≤ m := by
+  induction k generalizing C with
+  | zero => exact upper C h
+  | succ k ih => simpa using ih (C.map List.tail) (puncture_code (by omega : 0 < d+k) h)
+
 end EditCodes
